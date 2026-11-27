@@ -47,34 +47,8 @@
   --step-3: clamp(1.9rem, 1.4rem + 2vw, 2.7rem);
   --step-4: clamp(2.4rem, 1.6rem + 3.6vw, 4.2rem);
   --wrap: 1120px;
-}
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
-    --bg: #07131f;
-    --bg-2: #0b1c2d;
-    --surface: rgba(18, 38, 58, .62);
-    --surface-solid: #0f2336;
-    --line: rgba(160, 205, 240, .14);
-    --fg: #dce8f3;
-    --fg-soft: #93a9bf;
-    --heading: #eef6ff;
-    --plate: rgba(240, 247, 255, .92);
-    --shadow: 0 18px 50px -24px rgba(0, 0, 0, .7);
-    color-scheme: dark;
-  }
-}
-:root[data-theme="dark"] {
-  --bg: #07131f;
-  --bg-2: #0b1c2d;
-  --surface: rgba(18, 38, 58, .62);
-  --surface-solid: #0f2336;
-  --line: rgba(160, 205, 240, .14);
-  --fg: #dce8f3;
-  --fg-soft: #93a9bf;
-  --heading: #eef6ff;
-  --plate: rgba(240, 247, 255, .92);
-  --shadow: 0 18px 50px -24px rgba(0, 0, 0, .7);
-  color-scheme: dark;
+  /* immer hell, unabhängig vom Gerätemodus (Wunsch Theo, 27.11.2026) */
+  color-scheme: light;
 }
 
 * { box-sizing: border-box; }
