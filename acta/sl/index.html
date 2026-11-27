@@ -388,6 +388,9 @@ section { padding-block: clamp(64px, 9vw, 120px); }
 .post time { font-family: var(--f-mono); font-size: .78rem; letter-spacing: .06em; color: var(--teal); text-transform: uppercase; }
 .post h3 { font-size: 1.1rem; }
 .post p { color: var(--fg-soft); font-size: .95rem; }
+.post.has-photo { grid-column: 1 / -1; }
+.post-photo { margin: 4px 0 0; border-radius: 12px; overflow: hidden; }
+.post-photo img { display: block; width: 100%; height: auto; }
 .post.upcoming { border-style: dashed; border-color: color-mix(in srgb, var(--lime) 60%, transparent); }
 .post.upcoming time { color: var(--lime); }
 .post.upcoming::after { content: ""; position: absolute; top: 22px; right: 22px; width: 10px; height: 10px; border-radius: 50%; background: var(--lime); animation: nowPulse 2s ease-out infinite; }
@@ -489,9 +492,10 @@ footer .wrap { display: grid; grid-template-columns: auto 1fr; gap: 28px 40px; a
           <h3>Začenja se pisanje zbirke orodij</h3>
           <p>Partnerji začenjajo pisati osem modulov v angleščini, na podlagi skupnih predlog in z medsebojnim pregledom vseh šol.</p>
         </article>
-        <article class="post reveal">
+        <article class="post has-photo reveal">
           <time datetime="2026-11-27">27. nov. 2026</time>
           <h3>Uvodno srečanje v Ljubljani</h3>
+          <figure class="post-photo"><img src="../assets/kickoff_ljubljana_2026-11-27.jpg" alt="Projektna skupina ACTA iz vseh štirih partnerskih organizacij pred zaslonom s predstavitvijo uvodnega srečanja v Ljubljani" width="1500" height="780" loading="lazy"></figure>
           <p>Štirje partnerji smo se prvič srečali v živo, gostitelj je bil Šolski center Velenje. Pregledali smo načrt dela in časovnico, skupaj pogledali strukturo osmih modulov ter se dogovorili o naslednjih korakih za zbirko orodij. Vsebine modulov bomo tukaj objavljali postopoma, ko bodo dokončane.</p>
         </article>
         <article class="post reveal">
